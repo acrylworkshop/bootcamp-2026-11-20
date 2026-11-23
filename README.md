@@ -32,10 +32,10 @@ One repository per participant who shared an app. Each is credited to its author
 | :--- | :--- | :--- |
 | Axel Kalinowski | [Hospital Autopilot](https://github.com/acrylworkshop/axel-kalinowski-hospital-autopilot) | Hospital resource planning (HRP) between 24 departments, with a load simulation. |
 | Juan Diaz | [3D Objects Camera Projections](https://github.com/acrylworkshop/juan-diaz-3d-camera-projections) | Geometric solids in a three.js space, camera projection onto their faces, and a Flat state that unfolds the selected solid. |
-| Vitalii Kuzminov | [Open City](https://github.com/acrylworkshop/vitalii-kuzminov-opencity) | His community instance of Open City, a cel-shaded 3D open-world game in a 1986 city. |
+| Vitalii Kuzminov | [Open City](https://github.com/acrylworkshop/vitalii-kuzminov-opencity) | A community instance of Open City, a cel-shaded 3D open-world game in a 1986 city. |
 | Brucey (Yi Yu Bruce Liu) | [WeirdnessTracker](https://github.com/acrylworkshop/bruce-liu-weirdnesstracker) | The camera scores how weird your face looks, learns whose face it is and keeps a history. |
 | Anthony M. Pesendorfer | [Bubbles](https://github.com/acrylworkshop/anthony-pesendorfer-bubbles) | A local canvas where every bubble is a note or a shell command, and Run walks them in the order you drew. |
-| Andreas Petersson | [ACRYL ADE](https://github.com/acrylworkshop/andreas-petersson-ade) | His community instance of ACRYL's Agent Development Environment, from the `acryl.ade` Blueprint. |
+| Andreas Petersson | [ACRYL ADE](https://github.com/acrylworkshop/andreas-petersson-ade) | A community instance of ACRYL's Agent Development Environment, from the `acryl.ade` Blueprint. |
 
 ## Run a result
 
